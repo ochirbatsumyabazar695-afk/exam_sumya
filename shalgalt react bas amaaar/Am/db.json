@@ -1,0 +1,153 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Тэмүүлэн багш",
+      "email": "teacher@gmail.com",
+      "password": "1234",
+      "role": "teacher",
+      "active": true
+    },
+    {
+      "id": "2",
+      "name": "Ану сурагч",
+      "email": "student@gmail.com",
+      "password": "1234",
+      "role": "student",
+      "active": true
+    },
+    {
+      "id": "3",
+      "name": "Админ",
+      "email": "admin@gmail.com",
+      "password": "1234",
+      "role": "admin",
+      "active": true
+    },
+    {
+      "id": "4",
+      "name": "Билгүүн сурагч",
+      "email": "student2@gmail.com",
+      "password": "1234",
+      "role": "student",
+      "active": true
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "React LMS",
+      "description": "React Router, Context, hooks ашиглан сургалтын систем бүтээх.",
+      "category": "Frontend",
+      "status": "active",
+      "teacherId": 1,
+      "enrolledStudentIds": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Advanced",
+      "description": "Асинхрон програмчлал, REST API, state management.",
+      "category": "Programming",
+      "status": "active",
+      "teacherId": 1,
+      "enrolledStudentIds": [
+        2
+      ]
+    },
+    {
+      "id": "3",
+      "title": "UI Design Basics",
+      "description": "Дизайн систем, component pattern, responsive layout.",
+      "category": "Design",
+      "status": "draft",
+      "teacherId": 1,
+      "enrolledStudentIds": [
+        "2"
+      ]
+    },
+    {
+      "title": "Python",
+      "description": "togloom bvteeh hahah",
+      "category": "Frontend",
+      "status": "active",
+      "teacherId": "1",
+      "enrolledStudentIds": [
+        "2"
+      ],
+      "id": "W8M8mc752cU"
+    },
+    {
+      "title": "rfdegwergwr",
+      "description": "sdvsdvsv",
+      "category": "Frontend",
+      "status": "active",
+      "teacherId": "1",
+      "enrolledStudentIds": [],
+      "id": "Ke-s5zwxL_A"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "1",
+      "courseId": 1,
+      "title": "Auth flow diagram",
+      "description": "Login, register, protected route-ийн урсгалыг тайлбарла.",
+      "dueDate": "2026-05-10"
+    },
+    {
+      "id": "2",
+      "courseId": 1,
+      "title": "Course CRUD",
+      "description": "Хичээл үүсгэх, засах, устгах ажиллагааг шалга.",
+      "dueDate": "2026-05-15"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "1",
+      "assignmentId": 1,
+      "studentId": 2,
+      "answer": "ProtectedRoute нь user болон role шалгана.",
+      "submittedAt": "2026-05-01T08:00:00.000Z",
+      "status": "submitted"
+    }
+  ],
+  "grades": [
+    {
+      "id": "1",
+      "courseId": 1,
+      "studentId": 2,
+      "teacherId": 1,
+      "score": 92,
+      "feedback": "Сайн тайлбарласан."
+    },
+    {
+      "id": "2",
+      "courseId": 2,
+      "studentId": 2,
+      "teacherId": 1,
+      "score": 85,
+      "feedback": "API хэсгээ сайжруулах боломжтой."
+    },
+    {
+      "courseId": 1,
+      "studentId": 4,
+      "score": 100,
+      "feedback": "sain",
+      "teacherId": "1",
+      "id": "-W-L-eyTEFM"
+    },
+    {
+      "courseId": "W8M8mc752cU",
+      "studentId": "4",
+      "score": 100,
+      "feedback": "fwecvsdva",
+      "teacherId": "1",
+      "id": "5qcGFLj-ELk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
